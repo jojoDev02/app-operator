@@ -6,4 +6,5 @@ metadata:
     app.kubernetes.io/managed-by: kustomize
   name: app-jojo-top
 spec:
-  replicas: 4
+  replicas: 1
+
